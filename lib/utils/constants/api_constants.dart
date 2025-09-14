@@ -10,12 +10,8 @@ import '../../routes/routes.dart';
 import '../popups/loaders.dart';
 
 /// Localhost
-/*const String baseUrl = "http://192.168.1.4:3879/api";
-const String fileUrl = "http://192.168.1.4:3879";*/
-
-/// static host
-const String baseUrl = "http://43.251.72.119:3879/api";
-const String fileUrl = "http://43.251.72.119:3879";
+const String baseUrl = "http://192.168.1.4:3879/api";
+const String fileUrl = "http://192.168.1.4:3879";
 
 dio.Options dioOptions = dio.Options(
   headers: {'Content-type': 'application/json', 'Accept': 'application/json'},
